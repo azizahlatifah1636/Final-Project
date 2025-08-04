@@ -1,6 +1,6 @@
 # Automation Testing Project
 
-This project provides comprehensive automation testing for both API and Web UI using Java, Cucumber BDD, RestAssured, and Selenium WebDriver with **Gradle** build system.
+This project provides comprehensive automation testing for both API and Web UI using Java, Cucumber BDD, RestAssured, and Selenium WebDriver with **Gradle** build system..
 
 ## Project Structure
 
